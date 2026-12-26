@@ -1,0 +1,4 @@
+Open-source code bundled here:
+three.js 0.170 (MIT, three.js authors)
+3d-tiles-renderer 0.4 (Apache-2.0, NASA/JPL and contributors) https://github.com/NASA-AMMOS/3DTilesRendererJS
+Draco decoder (Apache-2.0, Google) https://github.com/google/draco
